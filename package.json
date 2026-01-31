@@ -1,0 +1,38 @@
+{
+  "name": "@lxgicstudios/markdownify",
+  "version": "1.0.0",
+  "description": "HTML to Markdown converter CLI. Convert web pages, docs, articles to clean Markdown. Batch conversion support.",
+  "main": "src/index.js",
+  "bin": {
+    "markdownify": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "markdown",
+    "html",
+    "converter",
+    "documentation",
+    "cli",
+    "content",
+    "web-scraping"
+  ],
+  "author": "LXGIC Studios <lxgicstudios@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxgicstudios/markdownify.git"
+  },
+  "homepage": "https://github.com/lxgicstudios/markdownify#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/markdownify/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "turndown": "^7.1.2",
+    "jsdom": "^24.0.0"
+  }
+}
